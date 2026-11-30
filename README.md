@@ -1,5 +1,5 @@
 # 💫 About Me:
-<br><br>SQL (Advanced) | Python (Pandas, PySpark)<br>ETL Pipelines | Data Warehousing | Medallion Architecture<br>Delta Lake | Databricks | Lakehouse<br>Star Schema | Dimensional Modeling<br>EDA | Statistical Analysis | Data Quality Validation<br>Tableau | Power BI | Dashboard Development<br><br>Built:<br><br>End-to-End Data Warehouse (SQL Server + Tableau)<br>Scalable Lakehouse Pipeline (PySpark + Delta Lake)<br>Retail Analytics & Profit Optimization (Python + Power BI)<br><br>Focus:<br><br>Data → Insights → Business Decisions<br>Performance Optimization | Scalable Data Systems<br><br>Open to:<br>Data Analyst | BI Developer | Data Engineer Roles
+<br><br>SQL (Advanced) | Python (Pandas, PySpark)<br>ETL Pipelines | Data Warehousing | Medallion Architecture<br>Delta Lake | Databricks | Lakehouse<br>Star Schema | Dimensional Modeling<br>EDA | Statistical Analysis | Data Quality Validation<br>Tableau | Power BI | Dashboard Development<br><br>Built:<br><br>End-to-End Data Warehouse (SQL Server + Tableau)<br>Scalable Lakehouse Pipeline (PySpark + Delta Lake)<br>Retail Analytics & Profit Optimization (Python + Power BI)<br><br>Focus:<br><br>Data → Insights → Business Decisions<br>Performance Optimization | Scalable Data Systems<br><br
 
 
 ## 🌐 Socials:
